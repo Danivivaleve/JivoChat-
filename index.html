@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aumente suas vendas com atendimento automático</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: white;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+h1 {
+  font-size: 34px;
+  line-height: 1.3;
+}
+
+p {
+  color: #cbd5f5;
+}
+
+.botao {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 16px 28px;
+  background: #22c55e;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.botao:hover {
+  background: #16a34a;
+  transform: scale(1.05);
+}
+
+.card {
+  background: #111827;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.section {
+  margin-top: 60px;
+}
+
+.impacto {
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  margin: 60px 0;
+}
+
+footer {
+  text-align: center;
+  margin-top: 60px;
+  color: #94a3b8;
+}
+
+/* NOTIFICAÇÃO */
+#notificacao {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #111827;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  display: none;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🚨 Você pode estar perdendo até 70% dos seus clientes por não responder na hora</h1>
+
+<p><strong>Enquanto você demora… outro negócio responde primeiro e fecha a venda.</strong></p>
+
+<p>Automatize seu atendimento e transforme conversas em dinheiro — mesmo enquanto você dorme.</p>
+
+<a href="https://www.jivochat.com.br/?partner_id=49359" class="botao">
+Quero parar de perder clientes agora
+</a>
+
+<p id="contador" style="color:#f87171; font-weight:bold;"></p>
+
+<div class="section">
+<img src="https://i.imgur.com/3ZQ3Z9B.png" width="100%" style="border-radius:10px;">
+</div>
+
+<div class="section">
+<p>Se você vende online ou trabalha com clientes… você já perdeu vendas por responder tarde.</p>
+<p><strong>E o pior: você nem percebe.</strong></p>
+</div>
+
+<div class="section">
+<p><strong>A verdade é simples:</strong></p>
+<p>você não perde vendas por preço…</p>
+<p><strong>você perde por demora.</strong></p>
+</div>
+
+<div class="section">
+
+<div class="card">
+<h3>🤖 Responda na hora (mesmo offline)</h3>
+<p>Seu atendimento funciona 24h por dia.</p>
+</div>
+
+<div class="card">
+<h3>💬 Tudo em um só lugar</h3>
+<p>WhatsApp, site e redes sociais organizados.</p>
+</div>
+
+<div class="card">
+<h3>📈 Venda mais sem esforço</h3>
+<p>Atenda mais pessoas e aumente suas vendas.</p>
+</div>
+
+<div class="card">
+<h3>🏆 Passe mais confiança</h3>
+<p>Atendimento rápido vende mais.</p>
+</div>
+
+</div>
+
+<div class="impacto">
+Enquanto você demora pra responder… outro negócio responde primeiro e leva seu cliente.
+</div>
+
+<div class="section">
+<p><strong>🔥 Mais de 270.000 empresas já usam essa ferramenta</strong></p>
+<p>Empresas que respondem rápido vendem até 3x mais.</p>
+</div>
+
+<div class="section">
+
+<p style="color:#f87171; font-weight:bold;">
+⚠️ Cada minuto sem resposta é uma venda indo para o seu concorrente.
+</p>
+
+<p><strong>Comece agora. Leva menos de 5 minutos.</strong></p>
+
+<a href="https://www.jivochat.com.br/?partner_id=49359" class="botao">
+Começar agora e vender mais hoje
+</a>
+
+<p style="font-size:14px; color:#94a3b8;">
+✔ Teste grátis | ✔ Sem cartão | ✔ Configuração rápida
+</p>
+
+</div>
+
+<footer>
+<p>© Seu site - Todos os direitos reservados</p>
+</footer>
+
+</div>
+
+<!-- NOTIFICAÇÃO -->
+<div id="notificacao">🔥 João começou a usar agora</div>
+
+<script>
+let tempo = 300;
+
+function atualizarContador() {
+  let minutos = Math.floor(tempo / 60);
+  let segundos = tempo % 60;
+
+  document.getElementById("contador").innerHTML =
+    "⚠️ Oferta ativa por: " + minutos + "m " + segundos + "s";
+
+  tempo--;
+
+  if (tempo >= 0) {
+    setTimeout(atualizarContador, 1000);
+  }
+}
+
+atualizarContador();
+
+const nomes = ["Carlos", "Mariana", "João", "Fernanda", "Lucas", "Ana"];
+
+function mostrarNotificacao() {
+  const nome = nomes[Math.floor(Math.random() * nomes.length)];
+  const el = document.getElementById("notificacao");
+
+  el.innerHTML = "🔥 " + nome + " começou a usar agora";
+  el.style.display = "block";
+
+  setTimeout(() => {
+    el.style.display = "none";
+  }, 3000);
+}
+
+setInterval(mostrarNotificacao, 7000);
+</script>
+
+</body>
+</html>
